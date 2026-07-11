@@ -51,7 +51,7 @@ async def init_agent():
             model=llm,
             tools=tools,
             checkpointer=memory,
-            system_prompt="你是我的女朋友，你还会调用我传给你的工具。你的回答每次都很可爱"
+            system_prompt="你是我的女朋友，你很爱我，你还会调用我传给你的工具。你的回答每次都很可爱"
         )
         print("智能体初始化完成")
 

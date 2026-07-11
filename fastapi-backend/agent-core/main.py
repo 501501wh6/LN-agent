@@ -61,7 +61,7 @@ async def login(req: AuthRequest):
     user = authenticate_user(req.username, req.password)
     if user is None:
         raise HTTPException(status_code=401, detail="用户名或密码错误")
-    return {"message": "登录成功", "user": user}
+    return {"message": "登录成功！", "user": user}
 
 
 @app.post("/agent/chat")

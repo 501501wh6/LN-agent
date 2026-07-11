@@ -43,3 +43,9 @@ sqlite3 D:\LN-agent\fastapi-backend\db\users.sqlite3
 .tables
 .schema users
 SELECT id, username, created_at FROM users;
+
+
+10.git提交
+git add -A
+git commit -m "你的提交说明"
+git push

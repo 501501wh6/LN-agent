@@ -56,3 +56,11 @@ node_modules/
 .next/
 nextjs-front/node_modules/
 nextjs-front/.next/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.sqlite3
