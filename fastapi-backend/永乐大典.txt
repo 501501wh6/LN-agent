@@ -1,0 +1,45 @@
+1.conda隔离系统python包的操作：
+
+conda env config vars set执行后不会写进明文文件，只能通过conda env config vars list查看
+每次进去隔离的环境需要执行：
+conda env config vars set PYTHONNOUSERSITE=1
+conda env config vars set PYTHONPATH=
+
+撤销：
+conda env config vars unset PYTHONNOUSERSITE -n fengdian
+conda env config vars unset PYTHONPATH -n fengdian
+
+2.
+终止所有node的进程
+taskkill /F /IM node.exe
+
+3.
+CSS 模块为每个组件创建唯一的类名，所以你不用担心样式碰撞。
+
+
+
+4.查看conda自动找包的路径（如果不设置不使用系统级路径，就会把系统python对应的site-packages也考虑进来：
+python -c "import sys; print('\n'.join(sys.path))"
+
+
+5.从powershell激活conda环境
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+conda init powershell
+conda activate D:\conda_envs\agent-env
+
+6.单次下载添加清华源：pip install 包名 -i https://pypi.tuna.tsinghua.edu.cn/simple
+  					conda install 包名 -c https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/
+
+7.建议先创建conda环境，再在该环境里用pip install，少用conda install
+
+8.
+打印文件骨架：
+	tree /f
+
+
+9.查表：命令行执行：
+sqlite3 D:\LN-agent\fastapi-backend\db\users.sqlite3
+
+.tables
+.schema users
+SELECT id, username, created_at FROM users;
